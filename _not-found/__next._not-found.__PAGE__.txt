@@ -1,0 +1,33 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/02jvaitigu-u6.js"
+3:I[84834,["$2"],"Nav"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[22016,["$2"],""]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+:HL["/_next/static/chunks/2o4uz9co-hh7h.css","style"]
+8:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto flex min-h-[70vh] max-w-xl flex-col items-center justify-center px-4 text-center","children":[["$","p",null,{"className":"text-sm font-medium text-signal","children":"Error 404"}],["$","h1",null,{"className":"mt-3 text-4xl font-semibold tracking-tight","children":"This page doesn't exist"}],["$","p",null,{"className":"mt-3 text-muted","children":"The link may be old, or the project moved."}],["$","$L6",null,{"href":"/","className":"mt-8 rounded-full bg-ink px-5 py-2.5 text-base font-medium text-bg","children":"Back to home"}]]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+9:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2o4uz9co-hh7h.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/02jvaitigu-u6.js","async":true}]],["$","html",null,{"lang":"en","className":"Ur3q_a_variable iaM1Ya_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=false;try{var t=localStorage.getItem('theme');d=t?t==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches}catch(e){}if(d)document.documentElement.classList.add('dark')})();"}}]}],["$","body",null,{"className":"min-h-dvh font-sans","children":[["$","a",null,{"href":"#main","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-ink focus:px-3 focus:py-2 focus:text-bg","children":"Skip to content"}],["$","$L3",null,{}],["$","main",null,{"id":"main","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"mx-auto flex min-h-[70vh] max-w-xl flex-col items-center justify-center px-4 text-center","children":[["$","p",null,{"className":"text-sm font-medium text-signal","children":"Error 404"}],["$","h1",null,{"className":"mt-3 text-4xl font-semibold tracking-tight","children":"This page doesn't exist"}],["$","p",null,{"className":"mt-3 text-muted","children":"The link may be old, or the project moved."}],["$","$L6",null,{"href":"/","className":"mt-8 rounded-full bg-ink px-5 py-2.5 text-base font-medium text-bg","children":"Back to home"}]]}],[]]}]}],["$","footer",null,{"className":"border-t border-line","children":["$","div",null,{"className":"mx-auto flex max-w-6xl flex-col gap-2 px-4 py-8 text-sm text-faint sm:flex-row sm:items-center sm:justify-between sm:px-6","children":[["$","p",null,{"children":["© ",2026," ","Darwin Camahalan"]}],["$","p",null,{"children":"Built with Next.js, React, TypeScript and Tailwind CSS"}]]}]}]]}]]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f3f5f8","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0e1420","media":"(prefers-color-scheme: dark)"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Darwin Camahalan · Full-Stack Software Engineer"}],["$","meta","1",{"name":"description","content":"Full-Stack Software Engineer in the Philippines. I build fast, reliable web apps with React, Next.js and TypeScript, and ship practical AI features on the Claude and OpenAI APIs."}],["$","link","2",{"rel":"author","href":"https://darwincamahalan.github.io"}],["$","meta","3",{"name":"author","content":"Darwin Camahalan"}],["$","meta","4",{"name":"keywords","content":"Darwin Camahalan,Full-stack developer,React developer,Next.js developer,TypeScript,Software engineer Philippines,Remote developer"}],["$","meta","5",{"property":"og:title","content":"Darwin Camahalan · Full-Stack Software Engineer"}],["$","meta","6",{"property":"og:description","content":"Full-Stack Software Engineer in the Philippines. I build fast, reliable web apps with React, Next.js and TypeScript, and ship practical AI features on the Claude and OpenAI APIs."}],["$","meta","7",{"property":"og:url","content":"https://darwincamahalan.github.io/"}],["$","meta","8",{"property":"og:site_name","content":"Darwin Camahalan"}],["$","meta","9",{"property":"og:image","content":"https://darwincamahalan.github.io/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Darwin Camahalan"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Darwin Camahalan · Full-Stack Software Engineer"}],"$L15","$L16","$L17","$L18"]}]}],null]}],"$L19"]}],"p":"$@1a","v":null,"s":"$8"}},"u":"$@1b","b":"beY08p-j836aAy47EmKIy"}
+1c:I[27201,["$2"],"IconMark"]
+f:null
+15:["$","meta","16",{"name":"twitter:description","content":"Full-Stack Software Engineer in the Philippines. I build fast, reliable web apps with React, Next.js and TypeScript, and ship practical AI features on the Claude and OpenAI APIs."}]
+16:["$","meta","17",{"name":"twitter:image","content":"https://darwincamahalan.github.io/og.png"}]
+17:["$","link","18",{"rel":"icon","href":"/icon.svg"}]
+18:["$","$L1c","19",{}]
+19:["$","meta",null,{"name":"next-size-adjust","content":""}]
+8:300
+1b:true
+8:C
+a:"$undefined"
+7:"$undefined"
+1a:"$undefined"
+10:"$undefined"
