@@ -1,27 +1,67 @@
 1:"$Sreact.fragment"
-2:"/_next/static/chunks/12zzghlqdi8c5.js"
-3:"/_next/static/chunks/11tskd8oh243j.js"
-4:"/_next/static/chunks/1pb1rbkvqglch.js"
-5:I[84834,["$2","$3","$4"],"Nav"]
-6:I[39756,["$2","$3","$4"],"default"]
-7:I[37457,["$2","$3","$4"],"default"]
-8:I[22016,["$2","$3","$4"],""]
-9:I[53416,["$2","$3","$4"],"AnchorScroll"]
-a:I[79881,["$2","$3","$4"],"RevealRoot"]
-e:I[97367,["$2","$3","$4"],"OutletBoundary"]
-f:"$Sreact.suspense"
-11:"ViewportBoundary"
-12:I[97367,["$2","$3","$4"],"$11"]
-14:"MetadataBoundary"
-15:I[97367,["$2","$3","$4"],"$14"]
-17:I[68027,["$2","$3","$4"],"default",1]
-:HL["/_next/static/chunks/0b7deq_119yx0.css","style"]
-c:X
-d:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto flex min-h-[70vh] max-w-xl flex-col items-center justify-center px-4 text-center","children":[["$","p",null,{"className":"text-sm font-medium text-signal","children":"Error 404"}],["$","h1",null,{"className":"mt-3 text-4xl font-semibold tracking-tight","children":"This page doesn't exist"}],["$","p",null,{"className":"mt-3 text-muted","children":"The link may be old, or the project moved."}],["$","$L8",null,{"href":"/","className":"mt-8 rounded-full bg-ink px-5 py-2.5 text-base font-medium text-bg","children":"Back to home"}]]}],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":false,"v":null}}]]
-b:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qd"}]]
-0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0b7deq_119yx0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/11tskd8oh243j.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/1pb1rbkvqglch.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"Ur3q_a_variable iaM1Ya_variable Mkp2uW_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var r=document.documentElement,m=window.matchMedia('(prefers-color-scheme: dark)'),s=null;try{localStorage.removeItem('theme');s=sessionStorage.getItem('theme')}catch(e){}r.classList.toggle('dark',s?s==='dark':m.matches);var f=function(e){try{sessionStorage.removeItem('theme')}catch(x){}r.classList.toggle('dark',e.matches)};m.addEventListener?m.addEventListener('change',f):m.addListener(f)})();"}}]}],["$","body",null,{"className":"min-h-dvh font-sans","children":[["$","a",null,{"href":"#main","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-ink focus:px-3 focus:py-2 focus:text-bg","children":"Skip to content"}],["$","$L5",null,{}],["$","main",null,{"id":"main","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto flex min-h-[70vh] max-w-xl flex-col items-center justify-center px-4 text-center","children":[["$","p",null,{"className":"text-sm font-medium text-signal","children":"Error 404"}],["$","h1",null,{"className":"mt-3 text-4xl font-semibold tracking-tight","children":"This page doesn't exist"}],["$","p",null,{"className":"mt-3 text-muted","children":"The link may be old, or the project moved."}],["$","$L8",null,{"href":"/","className":"mt-8 rounded-full bg-ink px-5 py-2.5 text-base font-medium text-bg","children":"Back to home"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"border-t border-line","children":["$","div",null,{"className":"mx-auto flex max-w-6xl flex-col gap-4 px-4 py-8 text-sm text-faint sm:flex-row sm:items-center sm:justify-between sm:px-6","children":[["$","p",null,{"className":"flex items-center gap-3","children":[["$","svg",null,{"viewBox":"0 0 32 32","fill":"none","strokeWidth":2.6,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","className":"size-6 text-ink","children":[["$","path",null,{"d":"M5 7v18M5 7h4a9 9 0 0 1 0 18H5","stroke":"currentColor"}],["$","path",null,{"d":"M27.4 10.2A9 9 0 1 0 27.4 21.8","stroke":"var(--signal)"}]]}],"© ",2026," ","Darwin Camahalan"]}],["$","p",null,{"children":["Writing code since ",2020,"."]}]]}]}],["$","$L9",null,{}],["$","$La",null,{}]]}]]}]]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0b7deq_119yx0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"DGlXTq801nrPNh_UhXsFS"}
-c:C
-13:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#05070c","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#05070c","media":"(prefers-color-scheme: dark)"}]]
-18:I[27201,["$2","$3","$4"],"IconMark"]
-10:null
-16:[["$","title","0",{"children":"Darwin Camahalan · Full-Stack Software Engineer"}],["$","meta","1",{"name":"description","content":"Full-Stack Software Engineer in the Philippines. I build fast, reliable web apps with React, Next.js and TypeScript, and ship practical AI features on the Claude and OpenAI APIs."}],["$","link","2",{"rel":"author","href":"https://darwincamahalan.github.io"}],["$","meta","3",{"name":"author","content":"Darwin Camahalan"}],["$","meta","4",{"name":"keywords","content":"Darwin Camahalan,Full-stack developer,Software developer,Next.js developer,TypeScript,Software engineer Philippines,Remote developer"}],["$","meta","5",{"property":"og:title","content":"Darwin Camahalan · Full-Stack Software Engineer"}],["$","meta","6",{"property":"og:description","content":"Full-Stack Software Engineer in the Philippines. I build fast, reliable web apps with React, Next.js and TypeScript, and ship practical AI features on the Claude and OpenAI APIs."}],["$","meta","7",{"property":"og:url","content":"https://darwincamahalan.github.io/"}],["$","meta","8",{"property":"og:site_name","content":"Darwin Camahalan"}],["$","meta","9",{"property":"og:image","content":"https://darwincamahalan.github.io/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Darwin Camahalan"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Darwin Camahalan · Full-Stack Software Engineer"}],["$","meta","16",{"name":"twitter:description","content":"Full-Stack Software Engineer in the Philippines. I build fast, reliable web apps with React, Next.js and TypeScript, and ship practical AI features on the Claude and OpenAI APIs."}],["$","meta","17",{"name":"twitter:image","content":"https://darwincamahalan.github.io/og.png"}],["$","link","18",{"rel":"icon","href":"/icon.svg"}],["$","$L18","19",{}]]
+3:"/_next/static/chunks/12zzghlqdi8c5.js"
+4:"/_next/static/chunks/386-fp6561_lj.js"
+5:"/_next/static/chunks/3umhx10c4ag_p.js"
+6:I[84834,["$3","$4","$5"],"Nav"]
+7:I[39756,["$3","$4","$5"],"default"]
+8:I[37457,["$3","$4","$5"],"default"]
+9:I[22016,["$3","$4","$5"],""]
+14:I[68027,["$3","$4","$5"],"default",1]
+:HL["/_next/static/chunks/1sbrb9vyd8wgf.css","style"]
+2:T5f6,(function(w,d,ids){
+function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function put(k,v){try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}
+var asked=new URLSearchParams(location.search).get("analytics");
+if(asked==="off")put("analytics-off","1");
+if(asked==="on")put("analytics-off",null);
+if(get("analytics-off")==="1"||navigator.webdriver)return;
+var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}
+var europe=/^Europe\//.test(tz)||/^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)$/.test(tz);
+function load(src){var s=d.createElement("script");s.async=true;s.src=src;d.head.appendChild(s)}
+var a=w.siteAnalytics={europe:europe,ids:ids,started:false,start:function(){
+if(a.started)return;a.started=true;
+if(ids.ga){
+w["ga-disable-"+ids.ga]=false;
+w.dataLayer=w.dataLayer||[];
+w.gtag=function(){w.dataLayer.push(arguments)};
+w.gtag("consent","default",{analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
+w.gtag("js",new Date());
+w.gtag("config",ids.ga);
+load("https://www.googletagmanager.com/gtag/js?id="+ids.ga);
+}
+if(ids.clarity){
+w.clarity=w.clarity||function(){(w.clarity.q=w.clarity.q||[]).push(arguments)};
+w.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:"granted"});
+load("https://www.clarity.ms/tag/"+ids.clarity);
+}
+}};
+var choice=get("analytics-consent");
+if(choice?choice==="granted":!europe)a.start();
+})(window,document,{"ga":"G-0MERE095PP","clarity":"zq4t7s5i92"});10:X
+11:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L12","p":false,"v":null}}]]
+e:[["children",{"s":"/_not-found","h":512,"d":{"r":"$Lf","p":false,"v":"$10"},"c":"$Q11"}]]
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1sbrb9vyd8wgf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/386-fp6561_lj.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3umhx10c4ag_p.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"Ur3q_a_variable iaM1Ya_variable Mkp2uW_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var r=document.documentElement,m=window.matchMedia('(prefers-color-scheme: dark)'),s=null;try{localStorage.removeItem('theme');s=sessionStorage.getItem('theme')}catch(e){}r.classList.toggle('dark',s?s==='dark':m.matches);var f=function(e){try{sessionStorage.removeItem('theme')}catch(x){}r.classList.toggle('dark',e.matches)};m.addEventListener?m.addEventListener('change',f):m.addListener(f)})();"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"min-h-dvh font-sans","children":[["$","a",null,{"href":"#main","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-ink focus:px-3 focus:py-2 focus:text-bg","children":"Skip to content"}],["$","$L6",null,{}],["$","main",null,{"id":"main","children":["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto flex min-h-[70vh] max-w-xl flex-col items-center justify-center px-4 text-center","children":[["$","p",null,{"className":"text-sm font-medium text-signal","children":"Error 404"}],["$","h1",null,{"className":"mt-3 text-4xl font-semibold tracking-tight","children":"This page doesn't exist"}],["$","p",null,{"className":"mt-3 text-muted","children":"The link may be old, or the project moved."}],["$","$L9",null,{"href":"/","className":"mt-8 rounded-full bg-ink px-5 py-2.5 text-base font-medium text-bg","children":"Back to home"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$La","$Lb","$Lc","$Ld"]}]]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":"$L13","p":false,"v":null}},"m":"$undefined","G":["$14",["$L15"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"aBGHCurY940nP0c_N62Y3"}
+16:"CookieSettingsButton"
+17:I[52744,["$3","$4","$5"],"$16"]
+18:I[53416,["$3","$4","$5"],"AnchorScroll"]
+19:I[79881,["$3","$4","$5"],"RevealRoot"]
+1a:I[8116,["$3","$4","$5"],"Analytics"]
+1b:I[97367,["$3","$4","$5"],"OutletBoundary"]
+1c:"$Sreact.suspense"
+1e:"ViewportBoundary"
+1f:I[97367,["$3","$4","$5"],"$1e"]
+21:"MetadataBoundary"
+22:I[97367,["$3","$4","$5"],"$21"]
+a:["$","footer",null,{"className":"border-t border-line","children":["$","div",null,{"className":"mx-auto flex max-w-6xl flex-col gap-4 px-4 py-8 text-sm text-faint sm:flex-row sm:items-center sm:justify-between sm:px-6","children":[["$","p",null,{"className":"flex items-center gap-3","children":[["$","svg",null,{"viewBox":"0 0 32 32","fill":"none","strokeWidth":2.6,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","className":"size-6 text-ink","children":[["$","path",null,{"d":"M5 7v18M5 7h4a9 9 0 0 1 0 18H5","stroke":"currentColor"}],["$","path",null,{"d":"M27.4 10.2A9 9 0 1 0 27.4 21.8","stroke":"var(--signal)"}]]}],"© ",2026," ","Darwin Camahalan"]}],["$","div",null,{"className":"flex flex-wrap items-center gap-x-5 gap-y-2","children":[["$","p",null,{"children":["Writing code since ",2020,"."]}],["$","$L17",null,{}]]}]]}]}]
+b:["$","$L18",null,{}]
+c:["$","$L19",null,{}]
+d:["$","$L1a",null,{}]
+f:["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto flex min-h-[70vh] max-w-xl flex-col items-center justify-center px-4 text-center","children":[["$","p",null,{"className":"text-sm font-medium text-signal","children":"Error 404"}],["$","h1",null,{"className":"mt-3 text-4xl font-semibold tracking-tight","children":"This page doesn't exist"}],["$","p",null,{"className":"mt-3 text-muted","children":"The link may be old, or the project moved."}],["$","$L9",null,{"href":"/","className":"mt-8 rounded-full bg-ink px-5 py-2.5 text-base font-medium text-bg","children":"Back to home"}]]}],null,["$","$L1b",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]]}]
+13:["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L1f",null,{"children":"$L20"}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L23"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+15:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1sbrb9vyd8wgf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+10:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#05070c","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#05070c","media":"(prefers-color-scheme: dark)"}]]
+24:I[27201,["$3","$4","$5"],"IconMark"]
+1d:null
+23:[["$","title","0",{"children":"Darwin Camahalan · Full-Stack Software Engineer"}],["$","meta","1",{"name":"description","content":"Full-Stack Software Engineer in the Philippines. I build fast, reliable web apps with React, Next.js and TypeScript, and ship practical AI features on the Claude and OpenAI APIs."}],["$","link","2",{"rel":"author","href":"https://darwincamahalan.github.io"}],["$","meta","3",{"name":"author","content":"Darwin Camahalan"}],["$","meta","4",{"name":"keywords","content":"Darwin Camahalan,Full-stack developer,Software developer,Next.js developer,TypeScript,Software engineer Philippines,Remote developer"}],["$","meta","5",{"property":"og:title","content":"Darwin Camahalan · Full-Stack Software Engineer"}],["$","meta","6",{"property":"og:description","content":"Full-Stack Software Engineer in the Philippines. I build fast, reliable web apps with React, Next.js and TypeScript, and ship practical AI features on the Claude and OpenAI APIs."}],["$","meta","7",{"property":"og:url","content":"https://darwincamahalan.github.io/"}],["$","meta","8",{"property":"og:site_name","content":"Darwin Camahalan"}],["$","meta","9",{"property":"og:image","content":"https://darwincamahalan.github.io/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Darwin Camahalan"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Darwin Camahalan · Full-Stack Software Engineer"}],["$","meta","16",{"name":"twitter:description","content":"Full-Stack Software Engineer in the Philippines. I build fast, reliable web apps with React, Next.js and TypeScript, and ship practical AI features on the Claude and OpenAI APIs."}],["$","meta","17",{"name":"twitter:image","content":"https://darwincamahalan.github.io/og.png"}],["$","link","18",{"rel":"icon","href":"/icon.svg"}],["$","$L24","19",{}]]
