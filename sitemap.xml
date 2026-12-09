@@ -100,4 +100,9 @@
 <changefreq>yearly</changefreq>
 <priority>0.8</priority>
 </url>
+<url>
+<loc>https://darwincamahalan.github.io/projects/nstw-app/</loc>
+<changefreq>yearly</changefreq>
+<priority>0.5</priority>
+</url>
 </urlset>
