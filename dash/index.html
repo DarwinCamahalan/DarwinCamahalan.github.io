@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#05070c">
+<title>Portfolio analytics</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.svg">
+<link rel="stylesheet" href="css/dash.css">
+</head>
+<body>
+<div class="aurora"></div>
+<header class="bar"><div class="in">
+  <button class="iconbtn" id="burger" title="Show or hide the menu" aria-label="Show or hide the menu">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <div class="brand"><span class="logo">DC</span><span>Portfolio analytics</span></div>
+  <button class="findbtn" id="find" title="Jump to a page">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    Jump to… <kbd>⌘K</kbd>
+  </button>
+  <span class="spacer"></span>
+  <nav class="tabs" aria-label="Date range" id="tabs">
+    <button data-days="7" aria-pressed="false">7 days</button><button data-days="28" aria-pressed="true">28 days</button><button data-days="90" aria-pressed="false">90 days</button>
+  </nav>
+  <a class="live none" id="live" hidden><i></i><span></span></a>
+  <span class="stamp" id="stamp">Loading…</span>
+  <button class="iconbtn no-print" id="refresh" title="Refresh now" aria-label="Refresh now">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-.6 4"/><path d="M20 4v7h-7"/></svg>
+  </button>
+  <button class="iconbtn no-print" id="csv" title="Download CSV" aria-label="Download CSV">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 20h14"/></svg>
+  </button>
+  <button class="iconbtn no-print" id="print" title="Print or save as PDF" aria-label="Print or save as PDF">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6"/><rect x="4" y="9" width="16" height="7" rx="2"/><path d="M7 14h10v7H7z"/></svg>
+  </button>
+</div></header>
+<div class="shell">
+  <aside id="side"><nav id="nav" aria-label="Pages"></nav></aside>
+  <div class="wrap">
+    <main id="main"><div class="skeleton"></div><div class="skeleton"></div></main>
+    <footer>Numbers come from Google Analytics, refreshed every three minutes; a visit reaches the figures within about a day, while the live count is immediate. Visitors in Europe count only after they allow it, and automated browsers are not counted. Recordings and bot filtering come from Microsoft Clarity. The counters were reset on 18 December 2026, so everything here starts from that day.</footer>
+  </div>
+</div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
