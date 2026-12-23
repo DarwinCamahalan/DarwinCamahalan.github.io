@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0b0b">
+<title>Portfolio analytics</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.svg">
+<link rel="preconnect" href="https://script.google.com">
+<link rel="preconnect" href="https://script.googleusercontent.com" crossorigin>
+<link rel="modulepreload" href="app/main.js">
+<link rel="stylesheet" href="app/dash.css">
+<script src="app/boot.js"></script>
+</head>
+<body>
+<script>try{if(localStorage.getItem("dash-rail")==="1")document.body.classList.add("mini")}catch(e){}</script>
+<div class="app">
+  <aside class="rail" id="side" aria-label="Pages">
+    <div class="rail-head">
+      <a class="brand" href="#/status"><span class="mark"><svg viewBox="0 0 32 32" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7v18M5 7h4a9 9 0 0 1 0 18H5" stroke="currentColor"/><path d="M27.4 10.2A9 9 0 1 0 27.4 21.8" stroke="#ff5b2e"/></svg></span><span class="brand-text"><b>Portfolio</b><small>Analytics</small></span></a>
+      <button class="iconbtn rail-toggle" id="collapse" title="Collapse the menu" aria-label="Collapse the menu">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg>
+      </button>
+    </div>
+    <nav id="nav"></nav>
+    <div class="rail-foot" id="railfoot"></div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <div class="frame">
+    <header class="bar">
+      <button class="iconbtn only-mobile" id="burger" title="Menu" aria-label="Menu">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="crumbs" id="crumbs"><span>Monitor</span><b>Status</b></div>
+      <button class="search" id="find" title="Jump to a page">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <span>Search pages, projects, actions</span><kbd>⌘K</kbd>
+      </button>
+      <span class="grow"></span>
+      <div class="seg" id="tabs" role="group" aria-label="Date range">
+        <button data-days="7" aria-pressed="false" aria-label="7 days">7<span class="unit"> days</span><span class="unit-s">d</span></button><button data-days="28" aria-pressed="true" aria-label="28 days">28<span class="unit"> days</span><span class="unit-s">d</span></button><button data-days="90" aria-pressed="false" aria-label="90 days">90<span class="unit"> days</span><span class="unit-s">d</span></button>
+      </div>
+      <a class="live none" id="live" href="#/live"><i></i><span>Live</span></a>
+      <span class="stamp" id="stamp"></span>
+      <div class="bar-actions">
+        <button class="iconbtn" id="refresh" title="Refresh now" aria-label="Refresh now"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-.6 4"/><path d="M20 4v7h-7"/></svg></button>
+        <button class="iconbtn" id="csv" title="Download CSV" aria-label="Download CSV"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 20h14"/></svg></button>
+        <button class="iconbtn" id="print" title="Print or save as PDF" aria-label="Print or save as PDF"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="7" rx="2"/><path d="M7 14h10v7H7z"/></svg></button>
+      </div>
+    </header>
+    <main id="main" class="skel"></main>
+    <footer class="foot">Counts come from Google Analytics, refreshed every three minutes; a visit reaches them within about a day, while the live count is immediate. Replays, heatmaps and the person or bot score come from the site's own recorder, and Microsoft Clarity is kept as a second opinion. Your own visits are left out everywhere. Visitors in Europe count only after they allow it. Google Analytics figures start on 20 December 2026: the counters were reset on 18 December, and the two days before held only your own checks.</footer>
+  </div>
+</div>
+<script type="module" src="app/main.js"></script>
+</body>
+</html>

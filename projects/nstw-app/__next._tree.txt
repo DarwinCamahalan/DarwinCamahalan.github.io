@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/2g63u_w3nkw47.css","style"]
+:HL["/_next/static/media/Geist_Variable-s.p.43azbxi7zpibd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"nstw-app","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"projects","h":262208,"c":"$Q2"}]]
+0:{"b":"8ib8vnr3Y9COjtT7W1cJ_","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

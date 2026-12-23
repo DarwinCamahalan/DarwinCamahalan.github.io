@@ -1,0 +1,35 @@
+User-Agent: *
+Allow: /
+Disallow: /directory/
+Disallow: /dash/
+Disallow: /analytics/
+Disallow: /rec/
+
+User-Agent: GPTBot
+User-Agent: CCBot
+User-Agent: Google-Extended
+User-Agent: Applebot-Extended
+User-Agent: Bytespider
+User-Agent: meta-externalagent
+User-Agent: ClaudeBot
+User-Agent: anthropic-ai
+User-Agent: cohere-ai
+User-Agent: cohere-training-data-crawler
+User-Agent: Diffbot
+User-Agent: Omgilibot
+User-Agent: Omgili
+User-Agent: ImagesiftBot
+User-Agent: Timpibot
+User-Agent: PetalBot
+User-Agent: AhrefsBot
+User-Agent: SemrushBot
+User-Agent: MJ12bot
+User-Agent: DotBot
+User-Agent: DataForSeoBot
+User-Agent: BLEXBot
+User-Agent: Barkrowler
+User-Agent: serpstatbot
+User-Agent: Amazonbot
+Disallow: /
+
+Sitemap: https://darwincamahalan.github.io/sitemap.xml

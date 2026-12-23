@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!--
+  A honeypot for bots. The only link here is hidden in the site's footer: off-screen, hidden from screen
+  readers and out of the tab order, so no person reaches it, and robots.txt asks every crawler to stay
+  out. A bot that follows every link anyway lands here and this page:
+    - flags the browser (localStorage "site-bot"), so Google Analytics and Clarity never load in it;
+    - tells the recorder's endpoint, which scores the visit that brought it here as a bot and remembers
+      its device and network for a week, so its later visits score as bots too (Collect.gs, collectTrap_).
+  A browser switched off with ?analytics=off (the owner's) is left alone. Plain HTML on purpose: no
+  layout and no analytics of its own. If the recorder's /exec address changes, update it below too.
+-->
+<title>Directory</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#05070c;color:#9aa4b6;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}a{color:#eef1f6}</style>
+</head>
+<body>
+<p>Nothing to see here. <a href="/">Back to the portfolio</a>.</p>
+<script>
+(function (w, d) {
+  var ep = "https://script.google.com/macros/s/AKfycbzekOMBRcQ3nsR5I-NmJa-hBIeVjFQ1eUmN_iH1rPKmZf4QLG5DSnH06HKpk_Nx0F51/exec";
+  function get(kind, k) { try { return w[kind].getItem(k); } catch (e) { return null; } }
+  if (get("localStorage", "analytics-off") === "1") return;
+  try { w.localStorage.setItem("site-bot", JSON.stringify({ why: "trap", at: Date.now() })); } catch (e) {}
+  var b = { t: "trap", sid: get("sessionStorage", "rec-sid") || "", vid: get("localStorage", "rec-vid") || "", ua: navigator.userAgent,
+    r: d.referrer, wd: !!navigator.webdriver, w: screen.width, h: screen.height, l: navigator.language };
+  var sent = 0;
+  function send() { if (sent) return; sent = 1; try { navigator.sendBeacon(ep, JSON.stringify(b)); } catch (e) {} }
+  setTimeout(send, 2500);
+  try {
+    fetch("https://get.geojs.io/v1/ip/geo.json", { credentials: "omit" })
+      .then(function (r) { return r.json(); })
+      .then(function (g) { b.geo = { ip: g.ip, cc: g.country_code, country: g.country, city: g.city, region: g.region, org: g.organization_name, asn: g.asn, lat: Number(g.latitude) || null, lon: Number(g.longitude) || null }; })
+      .catch(function () {})
+      .then(send);
+  } catch (e) { send(); }
+})(window, document);
+</script>
+</body>
+</html>
